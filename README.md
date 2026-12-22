@@ -8,9 +8,9 @@ A make.fun bounty entry: a program whose whole job is to write the one line the 
 
 ## The line
 
-> Since December 1st I've held your star, your blinking lights, and Grandma's glass angel—so the needle in your sock this morning is my tip.
+> Since December 1st I've held your star, your blinking lights, and Grandma's glass angel on my weakest branch, unpaid—so no, the needle in your sock isn't an accident, it's my tip.
 
-The field complains about dry water bowls, climbing cats and crooked stars. This tree keeps a longer ledger: three weeks of unpaid labour, one fragile heirloom angel held without dropping her, and a payment collected this morning — a single needle, delivered exactly where it will be felt, and reclassified in the last two words from accident to wages.
+The field complains about dry water bowls, climbing cats and crooked stars. This tree keeps a longer ledger: three weeks of unpaid labour, one fragile heirloom angel balanced on its weakest branch without dropping her, and a payment collected this morning — a single needle, delivered exactly where it will be felt, denied as an accident and reclassified in the last two words as wages.
 
 ## How it runs
 
